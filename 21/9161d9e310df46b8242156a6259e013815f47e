@@ -1,0 +1,21 @@
+background.js
+  s_e53e1f6e3a0c90::t_6f2a76e22c5e6a 68-83,101-104
+manifest.json
+  s_e53e1f6e3a0c90::t_139b88332f923f 44-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "219161d9e310df46b8242156a6259e013815f47e",
+  "prompts": {},
+  "sessions": {
+    "s_e53e1f6e3a0c90": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "144e9f96-67d7-4586-831e-05d286e22b4a",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Tomer-Shalev <tomersh@papayaglobal.com>"
+    }
+  }
+}
